@@ -1,0 +1,40 @@
+name: Update ranking
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overbid-ranking-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate README
+        run: node scripts/generate_readme.mjs
+
+      - name: Commit and push if the ranking changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is unchanged."
+            exit 0
+          fi
+          git config user.name "overbid-bot"
+          git config user.email "bot@overbid.tools"
+          git add -- README.md
+          git commit -m "chore: sync Top 100 AI tools ranking ($(date -u +%Y-%m-%d))"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
