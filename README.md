@@ -1,6 +1,6 @@
 # Best AI Tools (December 2026) — Live Organic Ranking
 
-> Live organic ranking of the best AI tools, synced from the [Overbid Top 100](https://www.overbid.tools/best-ai-tools). **1,112** tools are in the catalog.
+> Live organic ranking of the best AI tools, synced from the [Overbid Top 100](https://www.overbid.tools/best-ai-tools). **1,114** tools are in the catalog.
 
 - [Top 100 Organic Ranking](https://www.overbid.tools/best-ai-tools)
 - [Spanish / Español](https://www.overbid.tools/es/mejores-herramientas-ia)
@@ -34,7 +34,7 @@ Placement on this list comes from transparent organic signals: community votes, 
 - [Content Creators](https://www.overbid.tools/guides/content-creators)
 - [Product Managers](https://www.overbid.tools/guides/product-managers)
 
-## Top 100 AI Tools (Updated 2026-12-20)
+## Top 100 AI Tools (Updated 2026-12-21)
 
 | # | Tool | Categories | Pricing | Summary |
 | --- | --- | --- | --- | --- |
@@ -44,38 +44,38 @@ Placement on this list comes from transparent organic signals: community votes, 
 | 4 | [CISOGenie](https://www.overbid.tools/tools/cisogenie) | AI Tools, Other | Freemium | AI risk-led security for SOC 2, ISO 27001, and more. |
 | 5 | [Grok](https://www.overbid.tools/tools/grok) | AI Tools | Freemium | Real-time AI with attitude, built by xAI. |
 | 6 | [Runway](https://www.overbid.tools/tools/runway) | AI Tools, Design & Creative | Freemium | Cinematic AI video generation and editing. |
-| 7 | [Lovable](https://www.overbid.tools/tools/lovable) | AI Tools, No-Code & Automation | Freemium | Describe an app and get a working product. |
-| 8 | [Notion](https://www.overbid.tools/tools/notion) | AI Tools, Productivity | Freemium | Docs, wikis, and lightweight databases in one workspace. |
+| 7 | [SkimNews](https://www.overbid.tools/tools/skimnews) | Productivity | Paid | AI-powered news aggregator delivering 30-second multi-source summaries. |
+| 8 | [Lovable](https://www.overbid.tools/tools/lovable) | AI Tools, No-Code & Automation | Freemium | Describe an app and get a working product. |
 | 9 | [KnowLens.ai](https://www.overbid.tools/tools/knowlens-ai) | Design & Creative | Paid | AI infographic generator transforming text into posters, slides, and video storyboards. |
-| 10 | [SkimNews](https://www.overbid.tools/tools/skimnews) | Productivity | Paid | AI-powered news aggregator delivering 30-second multi-source summaries. |
+| 10 | [Notion](https://www.overbid.tools/tools/notion) | AI Tools, Productivity | Freemium | Docs, wikis, and lightweight databases in one workspace. |
 | 11 | [Parley](https://www.overbid.tools/tools/parley) | Design & Creative, Finance & Business | Paid | AI agent intake layer connecting founders and investors without traditional intros. |
 | 12 | [Currai](https://www.overbid.tools/tools/currai) | Developer Tools, Marketing & Growth | Paid | LLM observability and prompt A/B testing platform. |
 | 13 | [Claude](https://www.overbid.tools/tools/claude) | AI Tools, Developer Tools | Freemium | Long-context assistant for writing and coding. |
 | 14 | [Adobe Firefly](https://www.overbid.tools/tools/adobe-firefly) | AI Tools, Design & Creative | Freemium | Commercially safe generative AI from Adobe. |
 | 15 | [Speko](https://www.overbid.tools/tools/speko) | AI Tools, Developer Tools | Freemium | OpenRouter for voice AI: one key, best STT + LLM + TTS. |
 | 16 | [Midjourney](https://www.overbid.tools/tools/midjourney) | AI Tools, Design & Creative | Paid | Highest-taste AI image generation. |
-| 17 | [Checkie-AI](https://www.overbid.tools/tools/checkie-ai) | Productivity | Free | AI-powered risk checker for contracts, freelance gigs, dating profiles and screenshots, highlighting red… |
-| 18 | [Gamma](https://www.overbid.tools/tools/gamma) | AI Tools, Design & Creative | Freemium | Beautiful presentations and docs generated in seconds. |
+| 17 | [Gamma](https://www.overbid.tools/tools/gamma) | AI Tools, Design & Creative | Freemium | Beautiful presentations and docs generated in seconds. |
+| 18 | [Checkie-AI](https://www.overbid.tools/tools/checkie-ai) | Productivity | Free | AI-powered risk checker for contracts, freelance gigs, dating profiles and screenshots, highlighting red… |
 | 19 | [Higgsfield AI](https://www.overbid.tools/tools/higgsfield) | AI Tools, Design & Creative | Freemium | Cinematic AI video and ad creation in one studio. |
 | 20 | [Durable](https://www.overbid.tools/tools/durable) | AI Tools, No-Code & Automation | Freemium | AI website builder for small businesses. |
-| 21 | [HeyGen](https://www.overbid.tools/tools/heygen) | AI Tools, Design & Creative | Freemium | AI avatars and video agents for marketing and training. |
-| 22 | [Kling AI](https://www.overbid.tools/tools/kling-ai) | AI Tools, Design & Creative | Freemium | AI video with impressive physics and motion control. |
-| 23 | [LTX Studio](https://www.overbid.tools/tools/ltx-studio) | AI Tools, Design & Creative | Freemium | AI video and storytelling studio for creators. |
-| 24 | [CoreBase](https://www.overbid.tools/tools/corebase) | Developer Tools, Finance & Business | Paid | Governed infrastructure for building AI agents on connected business data |
-| 25 | [Collart AI](https://www.overbid.tools/tools/collart-ai) | Design & Creative, Marketing & Growth | Paid | AI platform for generating and editing photos and videos |
-| 26 | [Lindy](https://www.overbid.tools/tools/lindy) | AI Tools, Marketing & Growth | Freemium | Build AI employees that run real workflows. |
-| 27 | [Cursor](https://www.overbid.tools/tools/cursor) | AI Tools, Developer Tools | Freemium | AI code editor that lives in your repo. |
+| 21 | [Collart AI](https://www.overbid.tools/tools/collart-ai) | Design & Creative, Marketing & Growth | Paid | AI platform for generating and editing photos and videos |
+| 22 | [HeyGen](https://www.overbid.tools/tools/heygen) | AI Tools, Design & Creative | Freemium | AI avatars and video agents for marketing and training. |
+| 23 | [Kling AI](https://www.overbid.tools/tools/kling-ai) | AI Tools, Design & Creative | Freemium | AI video with impressive physics and motion control. |
+| 24 | [LTX Studio](https://www.overbid.tools/tools/ltx-studio) | AI Tools, Design & Creative | Freemium | AI video and storytelling studio for creators. |
+| 25 | [CoreBase](https://www.overbid.tools/tools/corebase) | Developer Tools, Finance & Business | Paid | Governed infrastructure for building AI agents on connected business data |
+| 26 | [Cursor](https://www.overbid.tools/tools/cursor) | AI Tools, Developer Tools | Freemium | AI code editor that lives in your repo. |
+| 27 | [Lindy](https://www.overbid.tools/tools/lindy) | AI Tools, Marketing & Growth | Freemium | Build AI employees that run real workflows. |
 | 28 | [updream](https://www.overbid.tools/tools/updream) | Design & Creative, Productivity | — | AI-powered video creation assistant for Bilibili creators |
 | 29 | [TickClip: The Fiduciary Layer of E-Commerce](https://www.overbid.tools/tools/tickclip-the-fiduciary-layer-of-e-commerce) | Productivity | Paid | TickClip — The AI Shopping Agent That Can Tell You Not to Buy |
-| 30 | [Make](https://www.overbid.tools/tools/make) | Marketing & Growth, No-Code & Automation | Freemium | Visual automation for apps that do not talk to each other. |
-| 31 | [Dante AI](https://www.overbid.tools/tools/dante-ai) | AI Tools, Marketing & Growth | Freemium | Custom AI chatbots trained on your data. |
-| 32 | [Bolt.new](https://www.overbid.tools/tools/bolt-new) | AI Tools, Developer Tools | Freemium | Describe an app and get a working full-stack product. |
-| 33 | [HappySeeds](https://www.overbid.tools/tools/happyseeds) | No-Code & Automation, Other | — | Turn any idea into an AI-powered app. Describe it, we make it work. |
-| 34 | [Headspace](https://www.overbid.tools/tools/headspace) | AI Tools, Productivity | Paid | Mental health app for meditation, sleep, mindfulness, and therapy support |
-| 35 | [ChatPPT](https://www.overbid.tools/tools/chatppt) | Design & Creative, Productivity | — | AI tool for automatically creating, designing, and formatting PowerPoint presentations |
-| 36 | [Ahrefs](https://www.overbid.tools/tools/ahrefs) | Marketing & Growth, SEO & Content | Paid | Backlinks, keywords, and competitive SEO data. |
-| 37 | [Baklib](https://www.overbid.tools/tools/baklib) | No-Code & Automation, SEO & Content | Paid | AI-powered enterprise content platform for knowledge, assets, and digital experiences |
-| 38 | [MiniMax Design](https://www.overbid.tools/tools/minimax-design) | Design & Creative, Marketing & Growth | Paid | Multimodal AI studio for creating videos, images, audio, and campaigns |
+| 30 | [HappySeeds](https://www.overbid.tools/tools/happyseeds) | No-Code & Automation, Other | — | Turn any idea into an AI-powered app. Describe it, we make it work. |
+| 31 | [Make](https://www.overbid.tools/tools/make) | Marketing & Growth, No-Code & Automation | Freemium | Visual automation for apps that do not talk to each other. |
+| 32 | [Baklib](https://www.overbid.tools/tools/baklib) | No-Code & Automation, SEO & Content | Paid | AI-powered enterprise content platform for knowledge, assets, and digital experiences |
+| 33 | [MiniMax Design](https://www.overbid.tools/tools/minimax-design) | Design & Creative, Marketing & Growth | Paid | Multimodal AI studio for creating videos, images, audio, and campaigns |
+| 34 | [Dante AI](https://www.overbid.tools/tools/dante-ai) | AI Tools, Marketing & Growth | Freemium | Custom AI chatbots trained on your data. |
+| 35 | [Bolt.new](https://www.overbid.tools/tools/bolt-new) | AI Tools, Developer Tools | Freemium | Describe an app and get a working full-stack product. |
+| 36 | [Headspace](https://www.overbid.tools/tools/headspace) | AI Tools, Productivity | Paid | Mental health app for meditation, sleep, mindfulness, and therapy support |
+| 37 | [ChatPPT](https://www.overbid.tools/tools/chatppt) | Design & Creative, Productivity | — | AI tool for automatically creating, designing, and formatting PowerPoint presentations |
+| 38 | [Ahrefs](https://www.overbid.tools/tools/ahrefs) | Marketing & Growth, SEO & Content | Paid | Backlinks, keywords, and competitive SEO data. |
 | 39 | [Perplexity](https://www.overbid.tools/tools/perplexity) | AI Tools, SEO & Content | Freemium | AI search that actually cites its sources. |
 | 40 | [Lettertrace](https://www.overbid.tools/tools/lettertrace) | AI Tools, Marketing & Growth | Freemium | Track your brand visibility inside AI answers. |
 | 41 | [QuillBot](https://www.overbid.tools/tools/quillbot) | AI Tools, SEO & Content | Freemium | Paraphrasing and writing assistant. |
@@ -87,57 +87,57 @@ Placement on this list comes from transparent organic signals: community votes, 
 | 47 | [Tongyi Tingwu](https://www.overbid.tools/tools/tongyi-tingwu) | Developer Tools, Productivity | — | AI assistant for audio/video transcription and summaries |
 | 48 | [GitHub Copilot](https://www.overbid.tools/tools/github-copilot) | AI Tools, Developer Tools | Paid | AI pair programmer that lives in your IDE. |
 | 49 | [Aider](https://www.overbid.tools/tools/aider) | AI Tools, Developer Tools | Free | Open-source AI pair programming in your terminal. |
-| 50 | [EdWealth](https://www.overbid.tools/tools/edwealth) | Finance & Business, Productivity | Paid | AI money app providing portfolio diagnosis and stock trading signals. |
-| 51 | [TinyFish](https://www.overbid.tools/tools/tinyfish) | AI Tools, Developer Tools | Freemium | Web operating layer built for AI agents. |
-| 52 | [Puzzle](https://www.overbid.tools/tools/puzzle) | AI Tools, Finance & Business | Paid | AI bookkeeping for startups connected to Stripe and banks. |
-| 53 | [AISEO - 1](https://www.overbid.tools/tools/aiseo-1) | Finance & Business, SEO & Content | Paid | AISEO is a professional technical SEO audit and website certification platform that helps businesses detect… |
-| 54 | [Navos](https://www.overbid.tools/tools/navos) | Marketing & Growth, No-Code & Automation | Paid | An AI multi-agent platform optimizing global advertising workflows from insight to asset execution. |
-| 55 | [TraeWork](https://www.overbid.tools/tools/traework) | Developer Tools, No-Code & Automation | — | AI workspace for natural-language task execution and professional coding |
-| 56 | [Tome App AI](https://www.overbid.tools/tools/tome) | AI Tools, Productivity | Freemium | AI-powered storytelling and presentations. |
-| 57 | [Webflow](https://www.overbid.tools/tools/webflow) | Design & Creative, No-Code & Automation | Freemium | Visual web builder that still ships real sites. |
-| 58 | [Ari by Ariso](https://www.overbid.tools/tools/ari-by-ariso) | No-Code & Automation, Productivity | Paid | AI management system for projects, people, priorities, and company alignment |
-| 59 | [Numeric](https://www.overbid.tools/tools/numeric) | AI Tools, Finance & Business | Paid | AI close management and reconciliation for controllers. |
-| 60 | [Kleev](https://www.overbid.tools/tools/kleev) | Finance & Business, Productivity | Paid | AI-powered personal finance platform for spending, property, budgets, and wealth tracking |
-| 61 | [OmniCanvas](https://www.overbid.tools/tools/omnicanvas) | AI Tools, Productivity | Freemium | Infinite-canvas second brain for notes, sketches, and meetings. |
-| 62 | [Botmaker](https://www.overbid.tools/tools/botmaker) | Marketing & Growth, No-Code & Automation | Free | Conversational AI platform for multi-channel sales, support, and automation. |
-| 63 | [FN2](https://www.overbid.tools/tools/fn2) | Finance & Business, SEO & Content | Freemium | Compare Earnings Calls w/ AI - Autonomous Stock Research |
-| 64 | [Tipalti](https://www.overbid.tools/tools/tipalti) | AI Tools, Finance & Business | Paid | Global mass payouts and AP automation with AI. |
-| 65 | [Agencly](https://www.overbid.tools/tools/agencly) | Finance & Business, No-Code & Automation | Paid | All-in-one agency workspace for projects, clients, contracts, and billing |
-| 66 | [Alice](https://www.overbid.tools/tools/alice) | Developer Tools, No-Code & Automation | Paid | Alice is an AI assistant app for chatting with AI models and automating tasks. |
-| 67 | [EditItAll](https://www.overbid.tools/tools/edititall) | Other, Productivity | Free | Free private browser-based editors for photos, vectors, PDFs, images, and office files. |
-| 68 | [Otter.ai](https://www.overbid.tools/tools/otter) | AI Tools, Productivity | Freemium | AI meeting notes that join the call for you. |
-| 69 | [Copycat Cafe](https://www.overbid.tools/tools/copycat-cafe) | AI Tools, Productivity | Paid | AI-powered French and Spanish speaking practice through copying and conversation |
-| 70 | [Bosi AIPPT](https://www.overbid.tools/tools/bosi-aippt) | Design & Creative, Productivity | Paid | AI tool for generating and designing editable PowerPoint presentations |
-| 71 | [Corrath](https://www.overbid.tools/tools/corrath) | AI Tools, Developer Tools | Paid | AI gateway that secures requests, spending, and uptime. |
-| 72 | [ElevenLabs](https://www.overbid.tools/tools/elevenlabs) | AI Tools, Design & Creative | Freemium | The most realistic AI voice generation available. |
+| 50 | [FN2](https://www.overbid.tools/tools/fn2) | Finance & Business, SEO & Content | Freemium | Compare Earnings Calls w/ AI - Autonomous Stock Research |
+| 51 | [EdWealth](https://www.overbid.tools/tools/edwealth) | Finance & Business, Productivity | Paid | AI money app providing portfolio diagnosis and stock trading signals. |
+| 52 | [TinyFish](https://www.overbid.tools/tools/tinyfish) | AI Tools, Developer Tools | Freemium | Web operating layer built for AI agents. |
+| 53 | [Puzzle](https://www.overbid.tools/tools/puzzle) | AI Tools, Finance & Business | Paid | AI bookkeeping for startups connected to Stripe and banks. |
+| 54 | [ElevenLabs](https://www.overbid.tools/tools/elevenlabs) | AI Tools, Design & Creative | Freemium | The most realistic AI voice generation available. |
+| 55 | [AISEO - 1](https://www.overbid.tools/tools/aiseo-1) | Finance & Business, SEO & Content | Paid | AISEO is a professional technical SEO audit and website certification platform that helps businesses detect… |
+| 56 | [Navos](https://www.overbid.tools/tools/navos) | Marketing & Growth, No-Code & Automation | Paid | An AI multi-agent platform optimizing global advertising workflows from insight to asset execution. |
+| 57 | [TraeWork](https://www.overbid.tools/tools/traework) | Developer Tools, No-Code & Automation | — | AI workspace for natural-language task execution and professional coding |
+| 58 | [Tome App AI](https://www.overbid.tools/tools/tome) | AI Tools, Productivity | Freemium | AI-powered storytelling and presentations. |
+| 59 | [Webflow](https://www.overbid.tools/tools/webflow) | Design & Creative, No-Code & Automation | Freemium | Visual web builder that still ships real sites. |
+| 60 | [Ari by Ariso](https://www.overbid.tools/tools/ari-by-ariso) | No-Code & Automation, Productivity | Paid | AI management system for projects, people, priorities, and company alignment |
+| 61 | [Numeric](https://www.overbid.tools/tools/numeric) | AI Tools, Finance & Business | Paid | AI close management and reconciliation for controllers. |
+| 62 | [Kleev](https://www.overbid.tools/tools/kleev) | Finance & Business, Productivity | Paid | AI-powered personal finance platform for spending, property, budgets, and wealth tracking |
+| 63 | [OmniCanvas](https://www.overbid.tools/tools/omnicanvas) | AI Tools, Productivity | Freemium | Infinite-canvas second brain for notes, sketches, and meetings. |
+| 64 | [Botmaker](https://www.overbid.tools/tools/botmaker) | Marketing & Growth, No-Code & Automation | Free | Conversational AI platform for multi-channel sales, support, and automation. |
+| 65 | [Tipalti](https://www.overbid.tools/tools/tipalti) | AI Tools, Finance & Business | Paid | Global mass payouts and AP automation with AI. |
+| 66 | [Agencly](https://www.overbid.tools/tools/agencly) | Finance & Business, No-Code & Automation | Paid | All-in-one agency workspace for projects, clients, contracts, and billing |
+| 67 | [Alice](https://www.overbid.tools/tools/alice) | Developer Tools, No-Code & Automation | Paid | Alice is an AI assistant app for chatting with AI models and automating tasks. |
+| 68 | [EditItAll](https://www.overbid.tools/tools/edititall) | Other, Productivity | Free | Free private browser-based editors for photos, vectors, PDFs, images, and office files. |
+| 69 | [Otter.ai](https://www.overbid.tools/tools/otter) | AI Tools, Productivity | Freemium | AI meeting notes that join the call for you. |
+| 70 | [Copycat Cafe](https://www.overbid.tools/tools/copycat-cafe) | AI Tools, Productivity | Paid | AI-powered French and Spanish speaking practice through copying and conversation |
+| 71 | [Bosi AIPPT](https://www.overbid.tools/tools/bosi-aippt) | Design & Creative, Productivity | Paid | AI tool for generating and designing editable PowerPoint presentations |
+| 72 | [Corrath](https://www.overbid.tools/tools/corrath) | AI Tools, Developer Tools | Paid | AI gateway that secures requests, spending, and uptime. |
 | 73 | [Framer](https://www.overbid.tools/tools/framer) | Design & Creative, No-Code & Automation | Freemium | Design-to-site tool for marketing pages that move. |
 | 74 | [Adobe Podcast](https://www.overbid.tools/tools/adobe-podcast) | AI Tools, Design & Creative | Freemium | AI audio enhancement for creators. |
 | 75 | [AmazVid – Paste Product Link to Cinematic Video](https://www.overbid.tools/tools/amazvid-paste-product-link-to-cinematic-video) | Design & Creative, Marketing & Growth | Paid | AmazVid turns an Amazon, Shopify, Etsy or Temu product link into a cinematic listing video in minutes. No… |
 | 76 | [Caveman](https://www.overbid.tools/tools/caveman) | Developer Tools, Productivity | Paid | AI token optimization stack for reducing agent costs and context |
 | 77 | [Decksy](https://www.overbid.tools/tools/decksy) | Design & Creative, SEO & Content | Paid | AI presentation maker that creates researched, professional slides from topics, text, or uploaded documents. |
 | 78 | [ChatGPT](https://www.overbid.tools/tools/chatgpt) | AI Tools, Productivity | Freemium | The general-purpose AI assistant people actually use. |
-| 79 | [Sovi.AI](https://www.overbid.tools/tools/sovi-ai) | Marketing & Growth, Productivity | Paid | Sovi.AI is an AI study companion, AI writing assistant, and productivity tool for students that simplifies… |
-| 80 | [Claude Cowork](https://www.overbid.tools/tools/claude-cowork) | AI Tools, Productivity | Paid | Agentic coworker for knowledge work beyond coding. |
-| 81 | [N71](https://www.overbid.tools/tools/n71) | AI Tools, Productivity | — | Shared company brain for AI agents with live context. |
-| 82 | [SearchInsight AI](https://www.overbid.tools/tools/searchinsight-ai) | Marketing & Growth, SEO & Content | — | AI Search Tracking Tool |
-| 83 | [Foreverse](https://www.overbid.tools/tools/foreverse) | Design & Creative, Productivity | Paid | AI reader and roleplay app for branching fiction |
-| 84 | [Crisp3D AI](https://www.overbid.tools/tools/crisp3d-ai) | Developer Tools | Paid | Crisp3D: Turn Text and Images into 3D Models for Printing |
-| 85 | [Mailmodo 2.0 (YC S21)](https://www.overbid.tools/tools/mailmodo-2-0-yc-s21) | Design & Creative, Marketing & Growth | Paid | Complete Email Marketing Automation With AI Agents |
-| 86 | [ChatCut](https://www.overbid.tools/tools/chatcut) | Design & Creative, Developer Tools | Paid | AI video editor for prompt-based transcript editing |
-| 87 | [Choicer Voicer](https://www.overbid.tools/tools/choicer-voicer) | Design & Creative | Paid | AI workspace for voice creation, translation, dubbing, and sound effects |
-| 88 | [Baserow](https://www.overbid.tools/tools/baserow) | Developer Tools, No-Code & Automation | Paid | Open-source no-code platform for databases, applications, automations, and dashboards |
-| 89 | [OneCLI](https://www.overbid.tools/tools/onecli) | AI Tools, Developer Tools | Freemium | Open-source sandboxed agent harness for teams. |
-| 90 | [AI WORKERS - unlimited AI employees](https://www.overbid.tools/tools/ai-workers-unlimited-ai-employees) | Finance & Business, No-Code & Automation | — | Autonomous AI employees running business workflows 24/7. |
-| 91 | [AdCreative.ai](https://www.overbid.tools/tools/adcreative) | AI Tools, Marketing & Growth | Freemium | AI ad creatives that convert. |
-| 92 | [HairstylesPro](https://www.overbid.tools/tools/hairstylespro) | Marketing & Growth | Paid | Try on 600+ real hairstyles, explore 62 hair colors, or upload any hairstyle reference to see it on your own… |
-| 93 | [Stanley For 𝕏](https://www.overbid.tools/tools/stanley-for) | Marketing & Growth, Productivity | Paid | AI content strategist for planning, writing, and executing X content |
-| 94 | [Munder Difflin](https://www.overbid.tools/tools/munder-difflin) | AI Tools, Developer Tools | Freemium | Agent harness to run an office of your clones |
-| 95 | [Octen](https://www.overbid.tools/tools/octen) | Developer Tools, SEO & Content | Paid | Real-time search and retrieval infrastructure for AI applications |
-| 96 | [Jasper](https://www.overbid.tools/tools/jasper) | AI Tools, Marketing & Growth | Paid | Brand-consistent AI writing for marketing teams. |
-| 97 | [Any Doc to MD](https://www.overbid.tools/tools/any-doc-to-md) | Developer Tools, No-Code & Automation | Paid | Convert Any Document to Markdown for AI Workflows |
-| 98 | [Assistant De Venté](https://www.overbid.tools/tools/assistant-de-vent) | AI Tools, Productivity | Paid | AI personal shopper comparing prices across major UK retailers. |
-| 99 | [Basis](https://www.overbid.tools/tools/basis) | AI Tools, Finance & Business | Paid | AI agents for tax, audit, and advisory inside CPA firms. |
-| 100 | [QwenPaw](https://www.overbid.tools/tools/qwenpaw) | No-Code & Automation, Productivity | — | Open-source personal AI agent workstation with private memory and multi-channel access |
+| 79 | [SearchInsight AI](https://www.overbid.tools/tools/searchinsight-ai) | Marketing & Growth, SEO & Content | — | AI Search Tracking Tool |
+| 80 | [Sovi.AI](https://www.overbid.tools/tools/sovi-ai) | Marketing & Growth, Productivity | Paid | Sovi.AI is an AI study companion, AI writing assistant, and productivity tool for students that simplifies… |
+| 81 | [Claude Cowork](https://www.overbid.tools/tools/claude-cowork) | AI Tools, Productivity | Paid | Agentic coworker for knowledge work beyond coding. |
+| 82 | [N71](https://www.overbid.tools/tools/n71) | AI Tools, Productivity | — | Shared company brain for AI agents with live context. |
+| 83 | [OneCLI](https://www.overbid.tools/tools/onecli) | AI Tools, Developer Tools | Freemium | Open-source sandboxed agent harness for teams. |
+| 84 | [Mailmodo 2.0 (YC S21)](https://www.overbid.tools/tools/mailmodo-2-0-yc-s21) | Design & Creative, Marketing & Growth | Paid | Complete Email Marketing Automation With AI Agents |
+| 85 | [Foreverse](https://www.overbid.tools/tools/foreverse) | Design & Creative, Productivity | Paid | AI reader and roleplay app for branching fiction |
+| 86 | [Crisp3D AI](https://www.overbid.tools/tools/crisp3d-ai) | Developer Tools | Paid | Crisp3D: Turn Text and Images into 3D Models for Printing |
+| 87 | [AdCreative.ai](https://www.overbid.tools/tools/adcreative) | AI Tools, Marketing & Growth | Freemium | AI ad creatives that convert. |
+| 88 | [ChatCut](https://www.overbid.tools/tools/chatcut) | Design & Creative, Developer Tools | Paid | AI video editor for prompt-based transcript editing |
+| 89 | [Choicer Voicer](https://www.overbid.tools/tools/choicer-voicer) | Design & Creative | Paid | AI workspace for voice creation, translation, dubbing, and sound effects |
+| 90 | [Seed Audio](https://www.overbid.tools/tools/seed-audio) | Design & Creative, Developer Tools | Paid | Guide and production API platform for advanced AI voice, speech, and music. |
+| 91 | [Stanley For 𝕏](https://www.overbid.tools/tools/stanley-for) | Marketing & Growth, Productivity | Paid | AI content strategist for planning, writing, and executing X content |
+| 92 | [Baserow](https://www.overbid.tools/tools/baserow) | Developer Tools, No-Code & Automation | Paid | Open-source no-code platform for databases, applications, automations, and dashboards |
+| 93 | [AI WORKERS - unlimited AI employees](https://www.overbid.tools/tools/ai-workers-unlimited-ai-employees) | Finance & Business, No-Code & Automation | — | Autonomous AI employees running business workflows 24/7. |
+| 94 | [HairstylesPro](https://www.overbid.tools/tools/hairstylespro) | Marketing & Growth | Paid | Try on 600+ real hairstyles, explore 62 hair colors, or upload any hairstyle reference to see it on your own… |
+| 95 | [Munder Difflin](https://www.overbid.tools/tools/munder-difflin) | AI Tools, Developer Tools | Freemium | Agent harness to run an office of your clones |
+| 96 | [Any Doc to MD](https://www.overbid.tools/tools/any-doc-to-md) | Developer Tools, No-Code & Automation | Paid | Convert Any Document to Markdown for AI Workflows |
+| 97 | [Octen](https://www.overbid.tools/tools/octen) | Developer Tools, SEO & Content | Paid | Real-time search and retrieval infrastructure for AI applications |
+| 98 | [Pollo AI](https://www.overbid.tools/tools/pollo-ai) | AI Tools, Design & Creative | Freemium | Multi-model AI video and image suite for creators and marketers. |
+| 99 | [Assistant De Venté](https://www.overbid.tools/tools/assistant-de-vent) | AI Tools, Productivity | Paid | AI personal shopper comparing prices across major UK retailers. |
+| 100 | [Basis](https://www.overbid.tools/tools/basis) | AI Tools, Finance & Business | Paid | AI agents for tax, audit, and advisory inside CPA firms. |
 
 ## Submit a Tool or Embed Your Live Rank Badge
 
